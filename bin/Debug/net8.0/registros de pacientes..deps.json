@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "registros de pacientes./1.0.0": {
+        "runtime": {
+          "registros de pacientes..dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "registros de pacientes./1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

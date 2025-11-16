@@ -1,0 +1,14 @@
+C:\Users\Admind\Downloads\PROGRAMACION II\registros de pacientes\registros de pacientes\bin\Debug\net8.0\registros de pacientes..exe
+C:\Users\Admind\Downloads\PROGRAMACION II\registros de pacientes\registros de pacientes\bin\Debug\net8.0\registros de pacientes..deps.json
+C:\Users\Admind\Downloads\PROGRAMACION II\registros de pacientes\registros de pacientes\bin\Debug\net8.0\registros de pacientes..runtimeconfig.json
+C:\Users\Admind\Downloads\PROGRAMACION II\registros de pacientes\registros de pacientes\bin\Debug\net8.0\registros de pacientes..dll
+C:\Users\Admind\Downloads\PROGRAMACION II\registros de pacientes\registros de pacientes\bin\Debug\net8.0\registros de pacientes..pdb
+C:\Users\Admind\Downloads\PROGRAMACION II\registros de pacientes\registros de pacientes\obj\Debug\net8.0\registros de pacientes..GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admind\Downloads\PROGRAMACION II\registros de pacientes\registros de pacientes\obj\Debug\net8.0\registros de pacientes..AssemblyInfoInputs.cache
+C:\Users\Admind\Downloads\PROGRAMACION II\registros de pacientes\registros de pacientes\obj\Debug\net8.0\registros de pacientes..AssemblyInfo.cs
+C:\Users\Admind\Downloads\PROGRAMACION II\registros de pacientes\registros de pacientes\obj\Debug\net8.0\registros de pacientes..csproj.CoreCompileInputs.cache
+C:\Users\Admind\Downloads\PROGRAMACION II\registros de pacientes\registros de pacientes\obj\Debug\net8.0\registros de pacientes..dll
+C:\Users\Admind\Downloads\PROGRAMACION II\registros de pacientes\registros de pacientes\obj\Debug\net8.0\refint\registros de pacientes..dll
+C:\Users\Admind\Downloads\PROGRAMACION II\registros de pacientes\registros de pacientes\obj\Debug\net8.0\registros de pacientes..pdb
+C:\Users\Admind\Downloads\PROGRAMACION II\registros de pacientes\registros de pacientes\obj\Debug\net8.0\registros de pacientes..genruntimeconfig.cache
+C:\Users\Admind\Downloads\PROGRAMACION II\registros de pacientes\registros de pacientes\obj\Debug\net8.0\ref\registros de pacientes..dll
